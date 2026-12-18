@@ -12,7 +12,7 @@
           "quantity": 1400
         }
       ],
-      "lastPrice": 13.85
+      "lastPrice": 13.76
     },
     "600036": {
       "quantity": 400,
@@ -23,7 +23,7 @@
           "quantity": 400
         }
       ],
-      "lastPrice": 42.24
+      "lastPrice": 42.78
     },
     "000333": {
       "quantity": 200,
@@ -34,7 +34,7 @@
           "quantity": 200
         }
       ],
-      "lastPrice": 92.53
+      "lastPrice": 93.3
     },
     "002475": {
       "quantity": 300,
@@ -45,7 +45,7 @@
           "quantity": 300
         }
       ],
-      "lastPrice": 48.89
+      "lastPrice": 49
     }
   },
   "trades": [
@@ -311,14 +311,6 @@
     }
   ],
   "decisions": [
-    {
-      "time": "2026-09-29T13:17:21.351Z",
-      "date": "2026-09-29",
-      "actions": [
-        "行情已更新，尚未到每日调仓窗口"
-      ],
-      "totalAsset": 94566.2
-    },
     {
       "time": "2026-09-30T07:22:29.246Z",
       "date": "2026-09-30",
@@ -1274,13 +1266,17 @@
         "行情已更新，尚未到每日调仓窗口"
       ],
       "totalAsset": 98486.04
+    },
+    {
+      "time": "2026-12-18T07:09:30.992Z",
+      "date": "2026-12-18",
+      "actions": [
+        "行情已更新，尚未到每日调仓窗口"
+      ],
+      "totalAsset": 98763.04
     }
   ],
   "nav": [
-    {
-      "time": "2026-07-30T12:16:00.101Z",
-      "value": 100000
-    },
     {
       "time": "2026-07-31T11:11:17.094Z",
       "value": 100000
@@ -2236,340 +2232,344 @@
     {
       "time": "2026-12-17T13:43:19.427Z",
       "value": 98486.04
+    },
+    {
+      "time": "2026-12-18T07:09:30.992Z",
+      "value": 98763.04
     }
   ],
   "quotes": [
     {
       "code": "000001",
       "name": "平安银行",
-      "price": 11.78,
-      "previousClose": 11.85,
-      "open": 11.86,
-      "high": 11.86,
-      "low": 11.71,
-      "changePercent": -0.59,
-      "quoteTime": "20261217161500"
+      "price": 11.7,
+      "previousClose": 11.78,
+      "open": 11.75,
+      "high": 11.8,
+      "low": 11.7,
+      "changePercent": -0.68,
+      "quoteTime": "20261218150906"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "price": 92.53,
-      "previousClose": 92.62,
-      "open": 92.5,
-      "high": 93.08,
-      "low": 91.71,
-      "changePercent": -0.1,
-      "quoteTime": "20261217161421"
+      "price": 93.3,
+      "previousClose": 92.53,
+      "open": 92.15,
+      "high": 93.49,
+      "low": 91.54,
+      "changePercent": 0.83,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "000651",
       "name": "格力电器",
-      "price": 39.23,
-      "previousClose": 39.62,
-      "open": 39.5,
-      "high": 39.67,
-      "low": 39.16,
-      "changePercent": -0.98,
-      "quoteTime": "20261217161451"
+      "price": 39.57,
+      "previousClose": 39.23,
+      "open": 39.13,
+      "high": 39.62,
+      "low": 39,
+      "changePercent": 0.87,
+      "quoteTime": "20261218150851"
     },
     {
       "code": "000725",
       "name": "京东方Ａ",
-      "price": 4.34,
-      "previousClose": 4.35,
+      "price": 4.32,
+      "previousClose": 4.34,
       "open": 4.38,
-      "high": 4.39,
-      "low": 4.34,
-      "changePercent": -0.23,
-      "quoteTime": "20261217161430"
+      "high": 4.4,
+      "low": 4.31,
+      "changePercent": -0.46,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "000858",
       "name": "五 粮 液",
-      "price": 75.98,
-      "previousClose": 76.6,
-      "open": 76.35,
-      "high": 76.96,
-      "low": 75.88,
-      "changePercent": -0.81,
-      "quoteTime": "20261217161445"
+      "price": 76.15,
+      "previousClose": 75.98,
+      "open": 76.03,
+      "high": 76.57,
+      "low": 75.58,
+      "changePercent": 0.22,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "002050",
       "name": "三花智控",
-      "price": 35.52,
-      "previousClose": 35.79,
-      "open": 36,
-      "high": 36.69,
-      "low": 35.45,
-      "changePercent": -0.75,
-      "quoteTime": "20261217161500"
+      "price": 34.16,
+      "previousClose": 35.52,
+      "open": 35.92,
+      "high": 36.05,
+      "low": 34.09,
+      "changePercent": -3.83,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "002230",
       "name": "科大讯飞",
-      "price": 35.17,
-      "previousClose": 35.37,
-      "open": 35.39,
-      "high": 35.78,
-      "low": 35.15,
-      "changePercent": -0.57,
-      "quoteTime": "20261217161445"
+      "price": 34.76,
+      "previousClose": 35.17,
+      "open": 35.4,
+      "high": 35.49,
+      "low": 34.62,
+      "changePercent": -1.17,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "002415",
       "name": "海康威视",
-      "price": 35.52,
-      "previousClose": 36.03,
-      "open": 35.99,
-      "high": 36.01,
-      "low": 35.42,
-      "changePercent": -1.42,
-      "quoteTime": "20261217161451"
+      "price": 35.75,
+      "previousClose": 35.52,
+      "open": 35.6,
+      "high": 35.97,
+      "low": 35.5,
+      "changePercent": 0.65,
+      "quoteTime": "20261218150900"
     },
     {
       "code": "002475",
       "name": "立讯精密",
-      "price": 48.89,
-      "previousClose": 47.42,
-      "open": 47.85,
-      "high": 50.35,
-      "low": 47.74,
-      "changePercent": 3.1,
-      "quoteTime": "20261217161430"
+      "price": 49,
+      "previousClose": 48.89,
+      "open": 49.72,
+      "high": 50.7,
+      "low": 48.68,
+      "changePercent": 0.22,
+      "quoteTime": "20261218150927"
     },
     {
       "code": "002594",
       "name": "比亚迪",
-      "price": 74.59,
-      "previousClose": 74.91,
-      "open": 74.91,
-      "high": 75.88,
-      "low": 74.52,
-      "changePercent": -0.43,
-      "quoteTime": "20261217161454"
+      "price": 74.45,
+      "previousClose": 74.59,
+      "open": 75.15,
+      "high": 75.38,
+      "low": 74.03,
+      "changePercent": -0.19,
+      "quoteTime": "20261218150900"
     },
     {
       "code": "300014",
       "name": "亿纬锂能",
-      "price": 40.44,
-      "previousClose": 40.89,
-      "open": 41.1,
-      "high": 41.38,
-      "low": 40.35,
-      "changePercent": -1.1,
-      "quoteTime": "20261217161430"
+      "price": 39.85,
+      "previousClose": 40.44,
+      "open": 40.68,
+      "high": 40.97,
+      "low": 39.75,
+      "changePercent": -1.46,
+      "quoteTime": "20261218150900"
     },
     {
       "code": "300059",
       "name": "东方财富",
-      "price": 17.88,
-      "previousClose": 18.06,
-      "open": 18.09,
-      "high": 18.11,
-      "low": 17.85,
-      "changePercent": -1,
-      "quoteTime": "20261217161445"
+      "price": 17.94,
+      "previousClose": 17.88,
+      "open": 17.97,
+      "high": 17.99,
+      "low": 17.82,
+      "changePercent": 0.34,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "300122",
       "name": "智飞生物",
-      "price": 13.85,
-      "previousClose": 13.9,
-      "open": 13.9,
-      "high": 14.08,
-      "low": 13.77,
-      "changePercent": -0.36,
-      "quoteTime": "20261217161415"
+      "price": 13.76,
+      "previousClose": 13.85,
+      "open": 14.15,
+      "high": 14.2,
+      "low": 13.63,
+      "changePercent": -0.65,
+      "quoteTime": "20261218150845"
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "price": 457.99,
-      "previousClose": 445,
-      "open": 454.95,
-      "high": 467.5,
-      "low": 450.5,
-      "changePercent": 2.92,
-      "quoteTime": "20261217161427"
+      "price": 452,
+      "previousClose": 457.99,
+      "open": 467.98,
+      "high": 471,
+      "low": 448.43,
+      "changePercent": -1.31,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "price": 206.73,
-      "previousClose": 206.16,
-      "open": 207,
-      "high": 209.66,
-      "low": 205.48,
-      "changePercent": 0.28,
-      "quoteTime": "20261217161430"
+      "price": 205.3,
+      "previousClose": 206.73,
+      "open": 209,
+      "high": 210.83,
+      "low": 205.25,
+      "changePercent": -0.69,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "600009",
       "name": "上海机场",
-      "price": 24.77,
-      "previousClose": 25.01,
-      "open": 24.97,
-      "high": 24.98,
-      "low": 24.7,
-      "changePercent": -0.96,
-      "quoteTime": "20261217161439"
+      "price": 24.78,
+      "previousClose": 24.77,
+      "open": 24.7,
+      "high": 24.85,
+      "low": 24.58,
+      "changePercent": 0.04,
+      "quoteTime": "20261218150904"
     },
     {
       "code": "600031",
       "name": "三一重工",
-      "price": 17.6,
-      "previousClose": 17.9,
-      "open": 17.88,
-      "high": 17.98,
-      "low": 17.55,
-      "changePercent": -1.68,
-      "quoteTime": "20261217161444"
+      "price": 17.65,
+      "previousClose": 17.6,
+      "open": 17.6,
+      "high": 17.65,
+      "low": 17.41,
+      "changePercent": 0.28,
+      "quoteTime": "20261218150917"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "price": 42.24,
-      "previousClose": 42.11,
-      "open": 42.1,
-      "high": 42.25,
-      "low": 41.8,
-      "changePercent": 0.31,
-      "quoteTime": "20261217161449"
+      "price": 42.78,
+      "previousClose": 42.24,
+      "open": 42.08,
+      "high": 42.79,
+      "low": 42.01,
+      "changePercent": 1.28,
+      "quoteTime": "20261218150914"
     },
     {
       "code": "600050",
       "name": "中国联通",
-      "price": 4.19,
-      "previousClose": 4.18,
-      "open": 4.18,
-      "high": 4.19,
-      "low": 4.16,
-      "changePercent": 0.24,
-      "quoteTime": "20261217161449"
+      "price": 4.16,
+      "previousClose": 4.19,
+      "open": 4.19,
+      "high": 4.21,
+      "low": 4.14,
+      "changePercent": -0.72,
+      "quoteTime": "20261218150912"
     },
     {
       "code": "600089",
       "name": "特变电工",
-      "price": 18.13,
-      "previousClose": 18.22,
-      "open": 18.17,
-      "high": 18.35,
-      "low": 18.1,
-      "changePercent": -0.49,
-      "quoteTime": "20261217161457"
+      "price": 18.15,
+      "previousClose": 18.13,
+      "open": 18.18,
+      "high": 18.22,
+      "low": 18.05,
+      "changePercent": 0.11,
+      "quoteTime": "20261218150928"
     },
     {
       "code": "600276",
       "name": "恒瑞医药",
-      "price": 45.55,
-      "previousClose": 48.1,
-      "open": 47.9,
-      "high": 48.09,
-      "low": 45.21,
-      "changePercent": -5.3,
-      "quoteTime": "20261217161447"
+      "price": 45.6,
+      "previousClose": 45.55,
+      "open": 45.7,
+      "high": 46.17,
+      "low": 45.28,
+      "changePercent": 0.11,
+      "quoteTime": "20261218150917"
     },
     {
       "code": "600309",
       "name": "万华化学",
-      "price": 68.68,
-      "previousClose": 69.7,
-      "open": 69.7,
-      "high": 69.93,
-      "low": 68.38,
-      "changePercent": -1.46,
-      "quoteTime": "20261217161456"
+      "price": 69,
+      "previousClose": 68.68,
+      "open": 68.68,
+      "high": 69.39,
+      "low": 68.53,
+      "changePercent": 0.47,
+      "quoteTime": "20261218150921"
     },
     {
       "code": "600519",
-      "name": "贵州茅台",
-      "price": 1512,
-      "previousClose": 1514.02,
-      "open": 1508,
-      "high": 1524.1,
-      "low": 1506.06,
-      "changePercent": -0.13,
-      "quoteTime": "20261217161455"
+      "name": "XD贵州茅",
+      "price": 1516.44,
+      "previousClose": 1486.4,
+      "open": 1490,
+      "high": 1522,
+      "low": 1486.6,
+      "changePercent": 2.02,
+      "quoteTime": "20261218150923"
     },
     {
       "code": "601012",
       "name": "隆基绿能",
-      "price": 10.6,
-      "previousClose": 10.8,
-      "open": 10.75,
-      "high": 10.82,
-      "low": 10.59,
-      "changePercent": -1.85,
-      "quoteTime": "20261217161450"
+      "price": 10.56,
+      "previousClose": 10.6,
+      "open": 10.63,
+      "high": 10.67,
+      "low": 10.52,
+      "changePercent": -0.38,
+      "quoteTime": "20261218150915"
     },
     {
       "code": "601088",
       "name": "中国神华",
-      "price": 50.2,
-      "previousClose": 50.36,
-      "open": 50.3,
-      "high": 50.3,
-      "low": 49.74,
-      "changePercent": -0.32,
-      "quoteTime": "20261217161450"
+      "price": 50.99,
+      "previousClose": 50.2,
+      "open": 49.82,
+      "high": 50.99,
+      "low": 49.7,
+      "changePercent": 1.57,
+      "quoteTime": "20261218150923"
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "price": 53.46,
-      "previousClose": 53.42,
-      "open": 53.29,
-      "high": 53.62,
-      "low": 53.11,
-      "changePercent": 0.07,
-      "quoteTime": "20261217161449"
+      "price": 53.69,
+      "previousClose": 53.46,
+      "open": 53.42,
+      "high": 53.88,
+      "low": 53.3,
+      "changePercent": 0.43,
+      "quoteTime": "20261218150917"
     },
     {
       "code": "601398",
       "name": "工商银行",
-      "price": 8.69,
-      "previousClose": 8.77,
-      "open": 8.73,
-      "high": 8.75,
-      "low": 8.56,
-      "changePercent": -0.91,
-      "quoteTime": "20261217161455"
+      "price": 8.73,
+      "previousClose": 8.69,
+      "open": 8.6,
+      "high": 8.73,
+      "low": 8.58,
+      "changePercent": 0.46,
+      "quoteTime": "20261218150923"
     },
     {
       "code": "601899",
       "name": "紫金矿业",
-      "price": 25.25,
-      "previousClose": 24.65,
-      "open": 24.58,
-      "high": 25.25,
-      "low": 24.55,
-      "changePercent": 2.43,
-      "quoteTime": "20261217161456"
+      "price": 25.04,
+      "previousClose": 25.25,
+      "open": 25.26,
+      "high": 25.37,
+      "low": 24.88,
+      "changePercent": -0.83,
+      "quoteTime": "20261218150924"
     },
     {
       "code": "603259",
       "name": "药明康德",
-      "price": 150.7,
-      "previousClose": 150.5,
-      "open": 150.51,
-      "high": 152.5,
-      "low": 149.85,
-      "changePercent": 0.13,
-      "quoteTime": "20261217161432"
+      "price": 153.5,
+      "previousClose": 150.7,
+      "open": 151.7,
+      "high": 154.28,
+      "low": 150.91,
+      "changePercent": 1.86,
+      "quoteTime": "20261218150928"
     },
     {
       "code": "688981",
       "name": "中芯国际",
-      "price": 119.25,
-      "previousClose": 119.72,
-      "open": 120,
-      "high": 120.5,
-      "low": 117.15,
-      "changePercent": -0.39,
-      "quoteTime": "20261217161444"
+      "price": 120.15,
+      "previousClose": 119.25,
+      "open": 120.44,
+      "high": 122.04,
+      "low": 119.59,
+      "changePercent": 0.75,
+      "quoteTime": "20261218150926"
     }
   ],
   "lastTradeDate": "2026-10-27",
-  "updatedAt": "2026-12-17T13:43:19.427Z"
+  "updatedAt": "2026-12-18T07:09:30.992Z"
 }
